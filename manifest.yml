@@ -1,0 +1,6 @@
+applications:
+  - name: jokes-app
+    memory: 256M
+    buildpacks:
+      - nodejs_buildpack
+    default-route: true
